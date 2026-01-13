@@ -132,13 +132,7 @@ public class MatrizInteractivaFX extends Application {
     }
 
     private Color obtenerColorPorNumero(char letra) {
-        if (letra == VACIO) {
-            return COLORES[0];
-        }
-        int x = Integer.parseInt(String.valueOf(letra));
-        if (x >= 0 && x < COLORES.length) {
-            return COLORES[x];
-        }
+        // TODO obtenerColorPorNumero
         return BLANCO;
     }
 
